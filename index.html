@@ -7,7 +7,7 @@
 <title>Buon compleanno Mamma ❤️</title>
 <meta property="og:title" content="Buon compleanno Mamma ❤️">
 <meta property="og:description" content="Una sorpresa per i tuoi 60 anni. Aprila!">
-<meta property="og:image" content="https://i.postimg.cc/SKw3RbCw/image.jpg">
+<meta property="og:image" content="https://gtj85wfjkb-gif.github.io/Mamma-/IMG_7467.jpeg">
 <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -174,7 +174,7 @@ nav button{width:44px;height:44px;border-radius:50%;border:none;background:rgba(
 </section>
 
 <section class="slide">
-<img class="ph" src="https://i.postimg.cc/SKw3RbCw/image.jpg" referrerpolicy="no-referrer" alt="">
+<img class="ph" src="IMG_7467.jpeg" alt="">
 <div class="h title" style="margin-top:14px">Ti aspetto a casa</div>
 <div class="cnt"><b id="days"></b><span id="dtxt"></span></div>
 <div class="heart" style="margin-top:10px">❤️</div>
@@ -203,9 +203,9 @@ setInterval(function(){var p=document.createElement('span');p.className='pt';p.t
 function burst(x,y){for(var i=0;i<9;i++){var b=document.createElement('span');b.className='burst';b.textContent=['❤️','🌸','✨','💕'][i%4];b.style.left=(x-11)+'px';b.style.top=(y-11)+'px';var a=Math.random()*6.28,r=60+Math.random()*60;b.style.setProperty('--x',Math.cos(a)*r+'px');b.style.setProperty('--y',Math.sin(a)*r+'px');document.body.appendChild(b);(function(b){setTimeout(function(){b.remove()},1000)})(b);}}
 document.addEventListener('pointerdown',function(e){if(e.target.closest('button,a,.pol,.card,.env,.cd,.field,.paper'))return;burst(e.clientX,e.clientY)});
 window.count60=function(){var n=0,el=$('#num');el.textContent=0;var t=setInterval(function(){n++;el.textContent=n;if(n>=60){clearInterval(t);boom()}},28)};
-var P=[['https://i.postimg.cc/R0jyhxK8/image.jpg','Il tuo abbraccio, il mio posto preferito'],['https://i.postimg.cc/cJKPdLtd/image.jpg','Io, te e papà'],['https://i.postimg.cc/Jh9v0CZS/image.jpg','Le nostre avventure'],['https://i.postimg.cc/YS4TtCLM/image.jpg','Sempre con quel sorriso'],['https://i.postimg.cc/SKw3RbCw/image.jpg','Bellissima, oggi e sempre']];
+var P=[['IMG_7465.jpeg','Il tuo abbraccio, il mio posto preferito'],['IMG_7464.jpeg','Io, te e papà'],['IMG_7466.jpeg','Le nostre avventure'],['IMG_7463.jpeg','Sempre con quel sorriso'],['IMG_7467.jpeg','Bellissima, oggi e sempre']];
 var st=$('#stack'),pols=[],tp=0;
-P.forEach(function(p,i){var d=document.createElement('div');d.className='pol';d.style.zIndex=P.length-i;d.style.transform='rotate('+(Math.random()*12-6)+'deg)';d.innerHTML='<img src="'+p[0]+'" referrerpolicy="no-referrer" alt=""><div class="cap">'+p[1]+'</div>';st.appendChild(d);pols.push(d)});
+P.forEach(function(p,i){var d=document.createElement('div');d.className='pol';d.style.zIndex=P.length-i;d.style.transform='rotate('+(Math.random()*12-6)+'deg)';d.innerHTML='<img src="'+p[0]+'" alt=""><div class="cap">'+p[1]+'</div>';st.appendChild(d);pols.push(d)});
 st.onclick=function(){if(tp>=pols.length)return;pols[tp].classList.add('gone');tp++;if(tp===pols.length)setTimeout(function(){pols.forEach(function(p){p.classList.remove('gone')});tp=0},800)};
 var sc=0,sy2=false,sp=false,C=[[75,104],[145,104],[110,59]];
 function msg(t){$('#icm').textContent=t}
