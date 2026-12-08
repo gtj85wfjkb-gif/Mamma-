@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fbd3d6">
+<title>Buon compleanno Mamma ❤️</title>
+<meta property="og:title" content="Buon compleanno Mamma ❤️">
+<meta property="og:description" content="Una sorpresa per i tuoi 60 anni. Aprila!">
+<meta property="og:image" content="https://i.postimg.cc/SKw3RbCw/image.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;font-family:'Playfair Display',Georgia,serif;color:#4a2c2a}
+body{background:linear-gradient(160deg,#ffd9c2,#fbc6d4 55%,#f7e3b5)}
+.h{font-family:'Dancing Script',cursive}
+#petals{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:1;opacity:.55}
+.pt{position:absolute;top:-40px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+.slide{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:24px 18px 100px;text-align:center;opacity:0;pointer-events:none;transition:opacity .7s,transform .7s;transform:translateX(40px);z-index:2;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.slide>*{flex-shrink:0}
+.slide>:first-child{margin-top:auto}
+.slide>:last-child{margin-bottom:auto}
+.slide.on{opacity:1;pointer-events:auto;transform:none}
+nav{position:fixed;bottom:14px;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:14px;z-index:5}
+nav button{width:44px;height:44px;border-radius:50%;border:none;background:rgba(255,255,255,.85);font-size:22px;color:#b5502e;cursor:pointer;padding:0}
+#dots{display:flex;gap:5px}.dot{width:7px;height:7px;border-radius:4px;background:rgba(181,80,46,.3);transition:width .3s}.dot.on{background:#b5502e;width:18px}
+.title{font-size:40px;color:#b5502e;margin:0 0 10px;line-height:1.2}
+.sub{font-size:17px;max-width:420px;line-height:1.6;margin:0 0 10px}
+.hint{font-size:14px;opacity:.75;margin-top:12px}
+.btn{border:none;background:#fff;color:#b5502e;font-family:inherit;font-size:15px;padding:10px 16px;border-radius:24px;margin:4px;cursor:pointer;box-shadow:0 3px 10px rgba(181,80,46,.15);text-decoration:none;display:inline-block}
+.pl{margin-top:16px;max-width:340px;width:100%}
+.pl .btn{display:block;margin:8px 0;font-size:14px}
+.burst{position:fixed;pointer-events:none;z-index:9;font-size:22px;animation:pop 1s ease-out forwards}
+@keyframes pop{to{transform:translate(var(--x),var(--y)) scale(.4);opacity:0}}
+.env{width:260px;height:170px;background:#c4603d;border-radius:10px;position:relative;cursor:pointer;animation:bob 2s ease-in-out infinite;margin-bottom:20px}
+.env:before{content:'';position:absolute;top:0;left:0;border-left:130px solid transparent;border-right:130px solid transparent;border-top:100px solid #a84c2e}
+.seal{position:absolute;left:50%;top:76px;margin-left:-24px;width:48px;height:48px;border-radius:50%;background:#d4a933;color:#fff;line-height:48px;font-size:18px}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.big{font-size:130px;line-height:1;color:#b5502e}
+.stack{position:relative;width:250px;height:320px;margin:10px auto}
+.pol{position:absolute;inset:0;background:#fff;padding:12px 12px 52px;box-shadow:0 8px 24px rgba(0,0,0,.18);border-radius:4px;transition:transform .6s,opacity .6s;cursor:pointer}
+.pol img{width:100%;height:100%;object-fit:cover;display:block;background:#f3e3dc}
+.pol .cap{position:absolute;bottom:12px;left:6px;right:6px;font-family:'Dancing Script',cursive;font-size:19px;color:#b5502e}
+.pol.gone{transform:translateX(130%) rotate(25deg)!important;opacity:0}
+.ic{position:relative;width:220px;height:200px;margin:6px auto}
+.bowl{position:absolute;bottom:0;left:20px;width:180px;height:80px;background:#fff;border-radius:0 0 90px 90px;border:4px solid #e8a6b5;z-index:3}
+.sc{position:absolute;width:80px;height:72px;border-radius:50%;background:#fff6dc;border:2px solid #f0dfb0;transform:scale(0);transition:transform .45s cubic-bezier(.3,1.6,.5,1);z-index:2}
+.sc.on{transform:scale(1)}
+.ic.syrup .sc:after{content:'';position:absolute;top:-2px;left:8px;right:8px;height:32px;background:#d6304f;border-radius:50% 50% 45% 45%;opacity:.85}
+.spr{position:absolute;width:3px;height:9px;border-radius:2px;z-index:4}
+#icm{min-height:26px;font-size:17px;color:#b5502e}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%;max-width:400px}
+.card{height:124px;perspective:600px;cursor:pointer}
+.ci{position:relative;width:100%;height:100%;transition:transform .6s;transform-style:preserve-3d}
+.card.f .ci{transform:rotateY(180deg)}
+.fa,.ba{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px;background:rgba(255,255,255,.8);font-size:15px}
+.fa span{font-size:34px;margin-bottom:4px}
+.ba{transform:rotateY(180deg);background:#fff;font-size:13.5px;line-height:1.45}
+.dz{font-size:58px;margin:10px 0}
+.dz span{display:inline-block}
+.dz.go span{animation:dance .5s ease-in-out infinite alternate}
+.dz.go span:nth-child(2){animation-delay:.25s}
+@keyframes dance{from{transform:rotate(-14deg)}to{transform:rotate(14deg) translateY(-14px)}}
+.field{position:relative;width:100%;max-width:420px;height:270px;border-radius:20px;background:linear-gradient(#ffe7d6,#cfe6b4);overflow:hidden;cursor:pointer;margin-top:6px}
+.fl{position:absolute;font-size:34px;transform:translate(-50%,-50%) scale(0);animation:grow .6s forwards}
+@keyframes grow{to{transform:translate(-50%,-50%) scale(1)}}
+#gz{min-height:52px;font-size:19px;color:#b5502e;max-width:400px;display:flex;align-items:center;justify-content:center}
+.paper{background:#fffaf2;max-width:520px;width:100%;border-radius:12px;padding:22px 20px;text-align:left;line-height:1.8;font-size:16px;box-shadow:0 8px 30px rgba(0,0,0,.12)}
+.paper p{margin:0 0 1rem}
+.cake{display:flex;justify-content:center;gap:18px}
+.cd{width:12px;height:50px;background:repeating-linear-gradient(45deg,#d4a933 0 6px,#fff 6px 12px);border-radius:3px;position:relative;cursor:pointer}
+.cd:before{content:'';position:absolute;left:50%;top:-24px;width:14px;height:22px;margin-left:-7px;background:#f2a33a;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;animation:fl .5s infinite alternate}
+.cd.out:before{display:none}
+@keyframes fl{to{transform:scale(1.15) translateY(-2px)}}
+.base{width:250px;height:70px;background:#f4c9d3;border-radius:10px;margin:0 auto;border-top:12px solid #fff}
+.ph{width:150px;height:150px;border-radius:50%;object-fit:cover;border:5px solid #fff;box-shadow:0 6px 20px rgba(0,0,0,.15);background:#f3e3dc}
+.heart{font-size:50px;animation:beat 1s infinite}
+@keyframes beat{50%{transform:scale(1.2)}}
+.cnt b{font-size:44px;color:#b5502e;display:block}
+@media (max-height:760px){
+.title{font-size:32px}.big{font-size:100px}.sub{font-size:15px}
+.stack{width:215px;height:270px}.ic{transform:scale(.85);margin:-10px auto}
+.card{height:104px}.fa span{font-size:28px}.ba{font-size:12.5px}
+.dz{font-size:46px}.field{height:220px}.ph{width:110px;height:110px}
+.cnt b{font-size:36px}.heart{font-size:40px}.paper{font-size:15px;padding:18px 16px}
+}
+</style>
+</head>
+<body>
+<div id="petals"></div>
+
+<section class="slide on">
+<div class="env" id="env"><div class="seal">60</div></div>
+<div class="h title">Per la mia Mamma</div>
+<div class="hint">Tocca la busta per aprirla</div>
+</section>
+
+<section class="slide" data-on="count60">
+<div class="h" style="font-size:34px;color:#b5502e">Wow...</div>
+<div class="big" id="num">0</div>
+<p class="sub" style="font-size:21px;font-style:italic">anni! Che traguardo meraviglioso!</p>
+<p class="sub">Sessant'anni di risate, di abbracci e di amore.</p>
+<div class="hint">Tocca lo schermo dove vuoi ✨</div>
+</section>
+
+<section class="slide">
+<div class="h title">I nostri momenti</div>
+<div class="stack" id="stack"></div>
+<div class="hint">Tocca la foto per sfogliare</div>
+</section>
+
+<section class="slide">
+<div class="h title">Ti ricordi?</div>
+<p class="sub">Tornavo a casa da scuola in una giornata calda e tu mi chiedevi: «Vuoi un po' di gelato?». Prepariamo la coppa insieme, come facevi tu:</p>
+<div class="ic" id="ic"><div class="sc" id="s0" style="left:35px;bottom:60px"></div><div class="sc" id="s1" style="left:105px;bottom:60px"></div><div class="sc" id="s2" style="left:70px;bottom:105px"></div><div class="bowl"></div></div>
+<div><button class="btn" id="bS">🍨 Pallina di vaniglia</button><button class="btn" id="bY">🍓 Sciroppo di fragola</button><button class="btn" id="bC">🌈 Codette colorate</button></div>
+<div id="icm"></div>
+</section>
+
+<section class="slide">
+<div class="h title">I miei ricordi del cuore</div>
+<div class="grid">
+<div class="card"><div class="ci"><div class="fa"><span>🍦</span>Gelato in giardino</div><div class="ba">Vaniglia, sciroppo di fragola e codette: sento ancora quel sapore.</div></div></div>
+<div class="card"><div class="ci"><div class="fa"><span>🎅</span>Il gioco di Babbo Natale</div><div class="ba">Quante volte ci abbiamo giocato! Sento ancora le nostre risate.</div></div></div>
+<div class="card"><div class="ci"><div class="fa"><span>💃</span>Balli in cucina</div><div class="ba">Tu, io e la musica: la cucina diventava la nostra pista da ballo.</div></div></div>
+<div class="card"><div class="ci"><div class="fa"><span>👨‍👩‍👧</span>Tu e papà</div><div class="ba">Insieme avete reso la mia infanzia meravigliosa.</div></div></div>
+<div class="card"><div class="ci"><div class="fa"><span>🪞</span>Sentirmi bella</div><div class="ba">Mi hai insegnato a guardarmi con gentilezza e a credere in me.</div></div></div>
+<div class="card"><div class="ci"><div class="fa"><span>✨</span>E mille altri</div><div class="ba">Tantissimi ricordi, e in ognuno ci sei tu.</div></div></div>
+</div>
+<div class="hint">Tocca le carte</div>
+</section>
+
+<section class="slide">
+<div class="h title">Balliamo in cucina?</div>
+<p class="sub">Come facevamo sempre, senza un motivo, solo perché eravamo felici.</p>
+<div class="dz" id="dz"><span>💃</span><span>🍳</span><span>💃</span></div>
+<button class="btn" id="bM">🎶 Metti la musica</button>
+<div class="pl">
+<div class="h" style="font-size:24px;color:#b5502e">La nostra playlist</div>
+<a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Mika+Relax+Take+It+Easy">▶ Mika · Relax, Take It Easy</a>
+<a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Samuele+Bersani+Freak">▶ Samuele Bersani · Freak</a>
+<a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Lunapop+50+Special">▶ Lùnapop · 50 Special</a>
+</div>
+</section>
+
+<section class="slide">
+<div class="h title">Grazie, Mamma</div>
+<div id="gz">Tocca il prato per far sbocciare un fiore</div>
+<div class="field" id="field"></div>
+</section>
+
+<section class="slide">
+<div class="h title">Una lettera per te</div>
+<div class="paper">
+<p class="h" style="font-size:28px;color:#b5502e">Cara Mamma,</p>
+<p>sessant'anni! Wow, che traguardo! Oggi vorrei essere lì ad abbracciarti forte, e invece ti scrivo da lontano. È il primo compleanno che ricordo senza di te accanto, e ti confesso che mi manchi tantissimo. Ma so perché sei lì: accanto ai nonni, a prenderti cura di loro con lo stesso amore con cui ti sei sempre presa cura di noi. Anche questo dice tutto di te.</p>
+<p>Oggi però voglio parlarti di quello che mi hai regalato tu.</p>
+<p>Se chiudo gli occhi e penso alla mia infanzia, ci sei tu in ogni ricordo. Tu e papà l'avete resa meravigliosa, piena di colori, di risate e di serenità. Porto nel cuore tantissimi ricordi, e il motivo per cui sono così speciali è semplice: c'eri tu.</p>
+<p>Mi ricordo quando tornavo a casa dalla scuola elementare nelle giornate calde e tu mi chiedevi se volevo un po' di gelato. Poi facevamo un piccolo picnic in giardino. Sento ancora il sapore di quelle palline di gelato alla vaniglia, con lo sciroppo di fragola e le codette colorate che mettevi nella ciotola. Erano momenti semplici, ma per me erano magici.</p>
+<p>Mi ricordo tutte le volte che abbiamo giocato al gioco di Babbo Natale, e quanto ridevamo. Mi ricordo quando ballavamo insieme in cucina, senza un motivo, solo perché eravamo felici. E ci sono tanti, tantissimi altri ricordi che custodisco come tesori.</p>
+<p>Grazie, Mamma. Grazie per avermi aiutata a diventare una persona sicura di sé e per avermi sempre fatta sentire bella. Grazie per tutto l'impegno, la fatica e i sacrifici che hai fatto, spesso senza che nessuno li vedesse, per permettermi di essere felice e di trovare la mia strada nella vita. Tutto quello che sono oggi porta dentro un pezzetto di te.</p>
+<p>Il 14 non arriva mai abbastanza presto. Ti aspetto a casa con un abbraccio lunghissimo e una festa come si deve. Magari anche con una ciotola di gelato alla vaniglia, sciroppo di fragola e codette... questa volta la preparo io.</p>
+<p>Buon sessantesimo compleanno, Mamma. Ti voglio un mondo di bene.</p>
+<p class="h" style="font-size:26px;color:#b5502e;text-align:right;margin:0">Con tutto il mio amore,<br>la tua bambina</p>
+</div>
+</section>
+
+<section class="slide">
+<div class="h title">Soffia le candeline!</div>
+<p class="sub">Una per ogni decennio. Tocca ogni fiammella.</p>
+<div style="margin-top:40px"><div class="cake"><div class="cd"></div><div class="cd"></div><div class="cd"></div><div class="cd"></div><div class="cd"></div><div class="cd"></div></div><div class="base"></div></div>
+<div id="wish" class="h title" style="visibility:hidden;margin-top:16px">Esprimi un desiderio!</div>
+</section>
+
+<section class="slide">
+<img class="ph" src="https://i.postimg.cc/SKw3RbCw/image.jpg" referrerpolicy="no-referrer" alt="">
+<div class="h title" style="margin-top:14px">Ti aspetto a casa</div>
+<div class="cnt"><b id="days"></b><span id="dtxt"></span></div>
+<div class="heart" style="margin-top:10px">❤️</div>
+<p class="h" style="font-size:26px;color:#b5502e;margin:6px 0">Ti voglio un mondo di bene, Mamma</p>
+<button class="btn" id="bR">↺ Rivedi dall'inizio</button>
+</section>
+
+<nav id="nav" style="visibility:hidden"><button id="pv">‹</button><div id="dots"></div><button id="nx">›</button></nav>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+<script>
+var $=function(s){return document.querySelector(s)};
+var COL=['#2E7D4F','#ffffff','#C4603D','#D4A933','#F4A6B8'];
+function boom(){if(window.confetti)confetti({particleCount:160,spread:110,origin:{y:.55},colors:COL});}
+var slides=[].slice.call(document.querySelectorAll('.slide')),cur=0,dots=$('#dots');
+slides.forEach(function(){var d=document.createElement('div');d.className='dot';dots.appendChild(d);});
+function go(i){if(i<0||i>=slides.length)return;stopMusic();slides[cur].classList.remove('on');cur=i;slides[cur].classList.add('on');slides[cur].scrollTop=0;
+[].forEach.call(dots.children,function(d,k){d.classList.toggle('on',k===cur)});
+$('#nav').style.visibility=cur===0?'hidden':'visible';var f=slides[cur].dataset.on;if(f&&window[f])window[f]();}
+$('#pv').onclick=function(){go(cur-1)};$('#nx').onclick=function(){go(cur+1)};
+$('#env').onclick=function(){boom();setTimeout(function(){go(1)},500)};
+$('#bR').onclick=function(){go(1)};
+var sx,sy;document.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+document.addEventListener('touchend',function(e){if(sx==null||cur===0)return;var dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5)go(dx<0?cur+1:cur-1);sx=null});
+setInterval(function(){var p=document.createElement('span');p.className='pt';p.textContent=['🌸','🌷','🌼','💗'][Math.floor(Math.random()*4)];p.style.left=Math.random()*100+'vw';p.style.fontSize=(12+Math.random()*12)+'px';var d=7+Math.random()*5;p.style.animationDuration=d+'s';$('#petals').appendChild(p);setTimeout(function(){p.remove()},d*1000)},900);
+function burst(x,y){for(var i=0;i<9;i++){var b=document.createElement('span');b.className='burst';b.textContent=['❤️','🌸','✨','💕'][i%4];b.style.left=(x-11)+'px';b.style.top=(y-11)+'px';var a=Math.random()*6.28,r=60+Math.random()*60;b.style.setProperty('--x',Math.cos(a)*r+'px');b.style.setProperty('--y',Math.sin(a)*r+'px');document.body.appendChild(b);(function(b){setTimeout(function(){b.remove()},1000)})(b);}}
+document.addEventListener('pointerdown',function(e){if(e.target.closest('button,a,.pol,.card,.env,.cd,.field,.paper'))return;burst(e.clientX,e.clientY)});
+window.count60=function(){var n=0,el=$('#num');el.textContent=0;var t=setInterval(function(){n++;el.textContent=n;if(n>=60){clearInterval(t);boom()}},28)};
+var P=[['https://i.postimg.cc/R0jyhxK8/image.jpg','Il tuo abbraccio, il mio posto preferito'],['https://i.postimg.cc/cJKPdLtd/image.jpg','Io, te e papà'],['https://i.postimg.cc/Jh9v0CZS/image.jpg','Le nostre avventure'],['https://i.postimg.cc/YS4TtCLM/image.jpg','Sempre con quel sorriso'],['https://i.postimg.cc/SKw3RbCw/image.jpg','Bellissima, oggi e sempre']];
+var st=$('#stack'),pols=[],tp=0;
+P.forEach(function(p,i){var d=document.createElement('div');d.className='pol';d.style.zIndex=P.length-i;d.style.transform='rotate('+(Math.random()*12-6)+'deg)';d.innerHTML='<img src="'+p[0]+'" referrerpolicy="no-referrer" alt=""><div class="cap">'+p[1]+'</div>';st.appendChild(d);pols.push(d)});
+st.onclick=function(){if(tp>=pols.length)return;pols[tp].classList.add('gone');tp++;if(tp===pols.length)setTimeout(function(){pols.forEach(function(p){p.classList.remove('gone')});tp=0},800)};
+var sc=0,sy2=false,sp=false,C=[[75,104],[145,104],[110,59]];
+function msg(t){$('#icm').textContent=t}
+function chk(){if(sc===3&&sy2&&sp){msg('Proprio come la facevi tu! Ora un picnic in giardino 🧺☀️');boom()}}
+$('#bS').onclick=function(){if(sc<3){$('#s'+sc).classList.add('on');sc++;msg('')}chk()};
+$('#bY').onclick=function(){if(!sc)return msg('Prima ci vuole il gelato!');$('#ic').classList.add('syrup');sy2=true;chk()};
+$('#bC').onclick=function(){if(!sc)return msg('Prima ci vuole il gelato!');if(!sp){sp=true;var cs=['#e63946','#f4a261','#2a9d8f','#8e44ad','#f1c40f','#3498db'];for(var i=0;i<45;i++){var c=C[Math.floor(Math.random()*sc)],a=Math.random()*6.28,r=Math.random()*28,s=document.createElement('span');s.className='spr';s.style.left=(c[0]+Math.cos(a)*r)+'px';s.style.top=(c[1]+Math.sin(a)*r-8)+'px';s.style.background=cs[i%6];s.style.transform='rotate('+Math.random()*180+'deg)';$('#ic').appendChild(s)}}chk()};
+[].forEach.call(document.querySelectorAll('.card'),function(c){c.onclick=function(){c.classList.toggle('f')}});
+var ac;function tone(f,t,d){ac=ac||new(window.AudioContext||window.webkitAudioContext)();var o=ac.createOscillator(),g=ac.createGain(),n=ac.currentTime+t;o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(.0001,n);g.gain.exponentialRampToValueAtTime(.2,n+.02);g.gain.exponentialRampToValueAtTime(.0001,n+d);o.connect(g);g.connect(ac.destination);o.start(n);o.stop(n+d+.05)}
+var loop=null;function riff(){[523,659,784,659,587,698,880,698].forEach(function(f,i){tone(f,i*.2,.18)})}
+function stopMusic(){if(loop){clearInterval(loop);loop=null}$('#dz').classList.remove('go');$('#bM').textContent='🎶 Metti la musica'}
+$('#bM').onclick=function(){if(loop)return stopMusic();riff();loop=setInterval(riff,1600);$('#dz').classList.add('go');this.textContent='⏸ Pausa'};
+var G=['Grazie per avermi fatta sentire bella','Grazie per avermi resa sicura di me','Grazie per ogni sacrificio fatto in silenzio','Grazie per avermi insegnato ad amare','Grazie per avermi aiutata a trovare la mia strada','Grazie per aver reso la mia vita così felice','...e per mille altri motivi ❤️'],gi=0;
+$('#field').addEventListener('pointerdown',function(e){var r=this.getBoundingClientRect(),f=document.createElement('span');f.className='fl';f.textContent=['🌸','🌷','🌼','🌺','🌻'][Math.floor(Math.random()*5)];f.style.left=(e.clientX-r.left)+'px';f.style.top=(e.clientY-r.top)+'px';this.appendChild(f);if(gi<G.length){$('#gz').textContent=G[gi];gi++;if(gi===G.length)boom()}});
+function auguri(){var N=[[392,.75],[392,.25],[440,1],[392,1],[523,1],[494,2],[392,.75],[392,.25],[440,1],[392,1],[587,1],[523,2],[392,.75],[392,.25],[784,1],[659,1],[523,1],[494,1],[440,2],[698,.75],[698,.25],[659,1],[523,1],[587,1],[523,2]],t=0;N.forEach(function(n){tone(n[0],t,n[1]*.38);t+=n[1]*.42})}
+var cds=document.querySelectorAll('.cd');[].forEach.call(cds,function(c){c.onclick=function(){c.classList.add('out');if(document.querySelectorAll('.cd.out').length===cds.length){$('#wish').style.visibility='visible';boom();setTimeout(boom,600);auguri()}}});
+var tg=new Date(2026,11,14),nw=new Date();nw.setHours(0,0,0,0);var dd=Math.round((tg-nw)/864e5);
+if(dd>1){$('#days').textContent=dd;$('#dtxt').textContent='giorni al tuo ritorno. Non vedo l\'ora!'}else if(dd===1){$('#days').textContent='Domani';$('#dtxt').textContent='torni finalmente a casa!'}else{$('#days').textContent='Bentornata';$('#dtxt').textContent='a casa, Mamma!'}
+go(0);
+</script>
+</body>
+</html>
